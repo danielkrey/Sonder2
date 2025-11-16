@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_28cf89c88b3d753a2b03e1bf64f1fc64 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_28cf89c88b3d753a2b03e1bf64f1fc64" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_28cf89c88b3d753a2b03e1bf64f1fc64 = L.map(
+                "map_28cf89c88b3d753a2b03e1bf64f1fc64",
+                {
+                    center: [34.75203217, -98.26615119000002],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 5,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ec69cc258ad0abfc50bd7a5c60b6459c = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+            var marker_30f51309336d2d56721bde1fe5589033 = L.marker(
+                [36.1379614, -86.8001172],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_e2c1f8194c18391f70723ce82001603c = L.popup({"maxWidth": 300});
+
+        
+            var html_631f45e5851175811eedcb79ad7f1161 = $(`<div id="html_631f45e5851175811eedcb79ad7f1161" style="width: 100.0%; height: 100.0%;"><b>#1 - Sonder Village 21 Apartments Hillsboro Village</b><br>1620 21st Ave S<br>Nashville, TN<br><a href="https://product.costar.com/detail/all-properties/19709870/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_e2c1f8194c18391f70723ce82001603c.setContent(html_631f45e5851175811eedcb79ad7f1161);
+        
+
+        marker_30f51309336d2d56721bde1fe5589033.bindPopup(popup_e2c1f8194c18391f70723ce82001603c)
+        ;
+
+        
+    
+    
+            marker_30f51309336d2d56721bde1fe5589033.bindTooltip(
+                `<div>
+                     #1: Sonder Village 21 Apartments Hillsboro Village
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bd6ae4aa34eefdfdd93fe1d7fc06e2a5 = L.marker(
+                [47.6151887, -122.3286237],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_0d88ee2ec87615db11f8cc03a1c82d65 = L.popup({"maxWidth": 300});
+
+        
+            var html_8e157f15d5ed2c31e307a588e4a8f33a = $(`<div id="html_8e157f15d5ed2c31e307a588e4a8f33a" style="width: 100.0%; height: 100.0%;"><b>#2 - Pivot Apartments Capitol Hill</b><br>1208 Pine St<br>Seattle, WA<br><a href="https://product.costar.com/detail/all-properties/19709366/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_0d88ee2ec87615db11f8cc03a1c82d65.setContent(html_8e157f15d5ed2c31e307a588e4a8f33a);
+        
+
+        marker_bd6ae4aa34eefdfdd93fe1d7fc06e2a5.bindPopup(popup_0d88ee2ec87615db11f8cc03a1c82d65)
+        ;
+
+        
+    
+    
+            marker_bd6ae4aa34eefdfdd93fe1d7fc06e2a5.bindTooltip(
+                `<div>
+                     #2: Pivot Apartments Capitol Hill
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f9b48452ad082018bca2f4cc3368b441 = L.marker(
+                [39.7550315, -105.0188796],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_cf0fb60ec850834d39d49c342f6c8325 = L.popup({"maxWidth": 300});
+
+        
+            var html_2131372f2b6be1ab10d34ded2d26918c = $(`<div id="html_2131372f2b6be1ab10d34ded2d26918c" style="width: 100.0%; height: 100.0%;"><b>#5 - Sonder Skyline Apartments LoHi</b><br>2600 Bryant St<br>Denver, CO<br><a href="https://product.costar.com/detail/all-properties/12398776/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_cf0fb60ec850834d39d49c342f6c8325.setContent(html_2131372f2b6be1ab10d34ded2d26918c);
+        
+
+        marker_f9b48452ad082018bca2f4cc3368b441.bindPopup(popup_cf0fb60ec850834d39d49c342f6c8325)
+        ;
+
+        
+    
+    
+            marker_f9b48452ad082018bca2f4cc3368b441.bindTooltip(
+                `<div>
+                     #5: Sonder Skyline Apartments LoHi
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a9c5cb248e232a8164e218f3ce3d4cee = L.marker(
+                [47.6144165, -122.3152327],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_5ab2fe1e9e911b6994067ee42ef4cc37 = L.popup({"maxWidth": 300});
+
+        
+            var html_c65f11ee471837f20404b642069283bb = $(`<div id="html_c65f11ee471837f20404b642069283bb" style="width: 100.0%; height: 100.0%;"><b>#3 - Sonder at Solis</b><br>1300 E Pike St<br>Seattle, WA<br><a href="https://product.costar.com/detail/all-properties/19709370/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_5ab2fe1e9e911b6994067ee42ef4cc37.setContent(html_c65f11ee471837f20404b642069283bb);
+        
+
+        marker_a9c5cb248e232a8164e218f3ce3d4cee.bindPopup(popup_5ab2fe1e9e911b6994067ee42ef4cc37)
+        ;
+
+        
+    
+    
+            marker_a9c5cb248e232a8164e218f3ce3d4cee.bindTooltip(
+                `<div>
+                     #3: Sonder at Solis
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_29c379e547f8834fabb45e26c6fd8e42 = L.marker(
+                [26.0130688, -80.142386],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_e7cebd70ee5ea354b1e185e17796b051 = L.popup({"maxWidth": 300});
+
+        
+            var html_60929ccd4a2dde7a385ce5fc5c8178c3 = $(`<div id="html_60929ccd4a2dde7a385ce5fc5c8178c3" style="width: 100.0%; height: 100.0%;"><b>#6 - The Circ Hotel Hollywood, Sonder</b><br>1780 Polk St<br>Fort Lauderdale, FL<br><a href="https://product.costar.com/detail/all-properties/10026914/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_e7cebd70ee5ea354b1e185e17796b051.setContent(html_60929ccd4a2dde7a385ce5fc5c8178c3);
+        
+
+        marker_29c379e547f8834fabb45e26c6fd8e42.bindPopup(popup_e7cebd70ee5ea354b1e185e17796b051)
+        ;
+
+        
+    
+    
+            marker_29c379e547f8834fabb45e26c6fd8e42.bindTooltip(
+                `<div>
+                     #6: The Circ Hotel Hollywood, Sonder
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_34056dcc6f804305e8fab43b03c31b72 = L.marker(
+                [33.422689, -111.9427697],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_2a7dcfe13118eb0ecef8ac728eb2571e = L.popup({"maxWidth": 300});
+
+        
+            var html_33ddb1d037d841eebb81b156828c7bd7 = $(`<div id="html_33ddb1d037d841eebb81b156828c7bd7" style="width: 100.0%; height: 100.0%;"><b>#4 - Sonder Mill Ave Apartments Tempe</b><br>750 S Ash Ave<br>Phoenix, AZ<br><a href="https://product.costar.com/detail/all-properties/19708183/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_2a7dcfe13118eb0ecef8ac728eb2571e.setContent(html_33ddb1d037d841eebb81b156828c7bd7);
+        
+
+        marker_34056dcc6f804305e8fab43b03c31b72.bindPopup(popup_2a7dcfe13118eb0ecef8ac728eb2571e)
+        ;
+
+        
+    
+    
+            marker_34056dcc6f804305e8fab43b03c31b72.bindTooltip(
+                `<div>
+                     #4: Sonder Mill Ave Apartments Tempe
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_51ee054e3a8aad2ccecc12a5a0596da6 = L.marker(
+                [36.1533836, -86.7704442],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_413188e8eaa05dc9b70d5b3ff724ee8d = L.popup({"maxWidth": 300});
+
+        
+            var html_3369025fdae8a1699498f703118e2d44 = $(`<div id="html_3369025fdae8a1699498f703118e2d44" style="width: 100.0%; height: 100.0%;"><b>#7 - LC SoBro, Sonder</b><br>723 2nd Ave S<br>Nashville, TN<br><a href="https://product.costar.com/detail/all-properties/19709489/contacts" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_413188e8eaa05dc9b70d5b3ff724ee8d.setContent(html_3369025fdae8a1699498f703118e2d44);
+        
+
+        marker_51ee054e3a8aad2ccecc12a5a0596da6.bindPopup(popup_413188e8eaa05dc9b70d5b3ff724ee8d)
+        ;
+
+        
+    
+    
+            marker_51ee054e3a8aad2ccecc12a5a0596da6.bindTooltip(
+                `<div>
+                     #7: LC SoBro, Sonder
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d30936f5f49e43a623f3c55fb7b6d8cf = L.marker(
+                [29.4184205, -98.4920073],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_218a979fb8c372c1128b905e4a646177 = L.popup({"maxWidth": 300});
+
+        
+            var html_2f122aa5c85e5c05cd44d242ed8ab26b = $(`<div id="html_2f122aa5c85e5c05cd44d242ed8ab26b" style="width: 100.0%; height: 100.0%;"><b>#8 - Sonder at La Villita</b><br>633 S Saint Marys St<br>San Antonio, TX<br><a href="https://product.costar.com/detail/all-properties/19755950/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_218a979fb8c372c1128b905e4a646177.setContent(html_2f122aa5c85e5c05cd44d242ed8ab26b);
+        
+
+        marker_d30936f5f49e43a623f3c55fb7b6d8cf.bindPopup(popup_218a979fb8c372c1128b905e4a646177)
+        ;
+
+        
+    
+    
+            marker_d30936f5f49e43a623f3c55fb7b6d8cf.bindTooltip(
+                `<div>
+                     #8: Sonder at La Villita
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7d9db6643097daaf3dbe47b87d956810 = L.marker(
+                [28.4244672, -81.4436119],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_14507bcd748fd861f8fb47d7db4b92a8 = L.popup({"maxWidth": 300});
+
+        
+            var html_c718a1c2c6dc04f716d2495f086cb273 = $(`<div id="html_c718a1c2c6dc04f716d2495f086cb273" style="width: 100.0%; height: 100.0%;"><b>#9 - Sonder Vista Cay Apartments</b><br>4000 Breakview Dr<br>Orlando, FL<br><a href="https://product.costar.com/detail/all-properties/19709274/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_14507bcd748fd861f8fb47d7db4b92a8.setContent(html_c718a1c2c6dc04f716d2495f086cb273);
+        
+
+        marker_7d9db6643097daaf3dbe47b87d956810.bindPopup(popup_14507bcd748fd861f8fb47d7db4b92a8)
+        ;
+
+        
+    
+    
+            marker_7d9db6643097daaf3dbe47b87d956810.bindTooltip(
+                `<div>
+                     #9: Sonder Vista Cay Apartments
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6e7bdd1c9693d9ef57cbc15e9ff6caa1 = L.marker(
+                [30.263315, -97.730866],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_3ca099c4dc578894f3c6fd0fe8b75c87 = L.popup({"maxWidth": 300});
+
+        
+            var html_71e6890f0f8145324ab16d1fb81c8acf = $(`<div id="html_71e6890f0f8145324ab16d1fb81c8acf" style="width: 100.0%; height: 100.0%;"><b>#10 - Sonder East 5th Apartments East Austin</b><br>415 Waller St<br>Austin, TX<br><a href="https://product.costar.com/detail/all-properties/19709531/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_3ca099c4dc578894f3c6fd0fe8b75c87.setContent(html_71e6890f0f8145324ab16d1fb81c8acf);
+        
+
+        marker_6e7bdd1c9693d9ef57cbc15e9ff6caa1.bindPopup(popup_3ca099c4dc578894f3c6fd0fe8b75c87)
+        ;
+
+        
+    
+    
+            marker_6e7bdd1c9693d9ef57cbc15e9ff6caa1.bindTooltip(
+                `<div>
+                     #10: Sonder East 5th Apartments East Austin
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dee8ac82806a65c197342ca5bd8bb2b9 = L.marker(
+                [39.7629872, -105.0109862],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_d37e962c31231902732c6a52c79b0a45 = L.popup({"maxWidth": 300});
+
+        
+            var html_aa92c072523477a1c3d5d43ab6c092ce = $(`<div id="html_aa92c072523477a1c3d5d43ab6c092ce" style="width: 100.0%; height: 100.0%;"><b>#11 - Sonder The Artesian Apartments LoHi</b><br>3282 Tejon St<br>Denver, CO<br><a href="https://product.costar.com/detail/all-properties/11243437/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_d37e962c31231902732c6a52c79b0a45.setContent(html_aa92c072523477a1c3d5d43ab6c092ce);
+        
+
+        marker_dee8ac82806a65c197342ca5bd8bb2b9.bindPopup(popup_d37e962c31231902732c6a52c79b0a45)
+        ;
+
+        
+    
+    
+            marker_dee8ac82806a65c197342ca5bd8bb2b9.bindTooltip(
+                `<div>
+                     #11: Sonder The Artesian Apartments LoHi
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ce6ff2e6869d8664e224ce2f9d59bfdb = L.marker(
+                [25.7918499, -80.141631],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_c92b81131feaee1e01dd5eb328e2e149 = L.popup({"maxWidth": 300});
+
+        
+            var html_af880ea206991bdac8be81e49f1634d1 = $(`<div id="html_af880ea206991bdac8be81e49f1634d1" style="width: 100.0%; height: 100.0%;"><b>#12 - Sonder by Marriott Bonvoy</b><br>1220 17th St<br>Miami, FL<br><a href="https://product.costar.com/detail/all-properties/19709368/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_c92b81131feaee1e01dd5eb328e2e149.setContent(html_af880ea206991bdac8be81e49f1634d1);
+        
+
+        marker_ce6ff2e6869d8664e224ce2f9d59bfdb.bindPopup(popup_c92b81131feaee1e01dd5eb328e2e149)
+        ;
+
+        
+    
+    
+            marker_ce6ff2e6869d8664e224ce2f9d59bfdb.bindTooltip(
+                `<div>
+                     #12: Sonder by Marriott Bonvoy
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_87d3784bcfa129056cd85ecd05263387 = L.marker(
+                [29.7293331, -95.3800363],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_69348c24d7a7dfe64a00ddf98d323f0f = L.popup({"maxWidth": 300});
+
+        
+            var html_b494ba6ba68236ce127a9665b8d07b87 = $(`<div id="html_b494ba6ba68236ce127a9665b8d07b87" style="width: 100.0%; height: 100.0%;"><b>#13 - Sonder The Hampstead</b><br>1508 Blodgett St<br>Houston, TX<br><a href="https://product.costar.com/detail/all-properties/19763033/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_69348c24d7a7dfe64a00ddf98d323f0f.setContent(html_b494ba6ba68236ce127a9665b8d07b87);
+        
+
+        marker_87d3784bcfa129056cd85ecd05263387.bindPopup(popup_69348c24d7a7dfe64a00ddf98d323f0f)
+        ;
+
+        
+    
+    
+            marker_87d3784bcfa129056cd85ecd05263387.bindTooltip(
+                `<div>
+                     #13: Sonder The Hampstead
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6cef50fdac92638cd16cc4bf56938dd8 = L.marker(
+                [36.1364275, -86.801787],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_bd48487a2566ec1c295405fbab47b1e5 = L.popup({"maxWidth": 300});
+
+        
+            var html_55066a1f1a41e684ae769afe4dc9d850 = $(`<div id="html_55066a1f1a41e684ae769afe4dc9d850" style="width: 100.0%; height: 100.0%;"><b>#14 - Sonder Belcourt Apartments Hillsboro Village</b><br>2111 Belcourt Ave<br>Nashville, TN<br><a href="https://product.costar.com/detail/all-properties/19709455/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_bd48487a2566ec1c295405fbab47b1e5.setContent(html_55066a1f1a41e684ae769afe4dc9d850);
+        
+
+        marker_6cef50fdac92638cd16cc4bf56938dd8.bindPopup(popup_bd48487a2566ec1c295405fbab47b1e5)
+        ;
+
+        
+    
+    
+            marker_6cef50fdac92638cd16cc4bf56938dd8.bindTooltip(
+                `<div>
+                     #14: Sonder Belcourt Apartments Hillsboro Village
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9f03208e49e251f338473552603d6235 = L.marker(
+                [39.765658, -104.975731],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_c5f7c4d8f7016b155933c0c4564c9570 = L.popup({"maxWidth": 300});
+
+        
+            var html_2032c506a1c8b27f0f452ff7b1fbde1b = $(`<div id="html_2032c506a1c8b27f0f452ff7b1fbde1b" style="width: 100.0%; height: 100.0%;"><b>#15 - Sonder Ceros Apartments RiNo</b><br>3354 Larimer St<br>Denver, CO<br><a href="https://product.costar.com/detail/all-properties/19709457/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_c5f7c4d8f7016b155933c0c4564c9570.setContent(html_2032c506a1c8b27f0f452ff7b1fbde1b);
+        
+
+        marker_9f03208e49e251f338473552603d6235.bindPopup(popup_c5f7c4d8f7016b155933c0c4564c9570)
+        ;
+
+        
+    
+    
+            marker_9f03208e49e251f338473552603d6235.bindTooltip(
+                `<div>
+                     #15: Sonder Ceros Apartments RiNo
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_03e75f06106121267966fc407736cd46 = L.marker(
+                [39.7621696, -105.0049192],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_a98eae050137922bc200d861dd2d07e0 = L.popup({"maxWidth": 300});
+
+        
+            var html_adb99d0ed251157360da642c909f5366 = $(`<div id="html_adb99d0ed251157360da642c909f5366" style="width: 100.0%; height: 100.0%;"><b>#16 - Sonder by Marriott Bonvoy</b><br>3206 Osage St<br>Denver, CO<br><a href="https://product.costar.com/detail/all-properties/8189687/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_a98eae050137922bc200d861dd2d07e0.setContent(html_adb99d0ed251157360da642c909f5366);
+        
+
+        marker_03e75f06106121267966fc407736cd46.bindPopup(popup_a98eae050137922bc200d861dd2d07e0)
+        ;
+
+        
+    
+    
+            marker_03e75f06106121267966fc407736cd46.bindTooltip(
+                `<div>
+                     #16: Sonder by Marriott Bonvoy
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5cd23d91e2cd236bee1e02518f6896ce = L.marker(
+                [33.45674, -112.0704055],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_d4e2ab47102b531fd796ac63e4cf47ee = L.popup({"maxWidth": 300});
+
+        
+            var html_6c939695c0e7da9a779275daa50f8f32 = $(`<div id="html_6c939695c0e7da9a779275daa50f8f32" style="width: 100.0%; height: 100.0%;"><b>#17 - Sonder Ida Apartments Downtown</b><br>250 E McKinley St<br>Phoenix, AZ<br><a href="https://product.costar.com/detail/all-properties/19711583/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_d4e2ab47102b531fd796ac63e4cf47ee.setContent(html_6c939695c0e7da9a779275daa50f8f32);
+        
+
+        marker_5cd23d91e2cd236bee1e02518f6896ce.bindPopup(popup_d4e2ab47102b531fd796ac63e4cf47ee)
+        ;
+
+        
+    
+    
+            marker_5cd23d91e2cd236bee1e02518f6896ce.bindTooltip(
+                `<div>
+                     #17: Sonder Ida Apartments Downtown
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d0045c4a738c06075bcfc2acc8ea878d = L.marker(
+                [39.7602599, -105.0156285],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_87a5e0f53d5508886aaf5778c2e446d5 = L.popup({"maxWidth": 300});
+
+        
+            var html_70e2c42e20d351b7de0078c52bd6ace2 = $(`<div id="html_70e2c42e20d351b7de0078c52bd6ace2" style="width: 100.0%; height: 100.0%;"><b>#18 - Sonder Zuni Apartments LoHi</b><br>3022 Zuni St<br>Denver, CO<br><a href="https://product.costar.com/detail/all-properties/19709762/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_87a5e0f53d5508886aaf5778c2e446d5.setContent(html_70e2c42e20d351b7de0078c52bd6ace2);
+        
+
+        marker_d0045c4a738c06075bcfc2acc8ea878d.bindPopup(popup_87a5e0f53d5508886aaf5778c2e446d5)
+        ;
+
+        
+    
+    
+            marker_d0045c4a738c06075bcfc2acc8ea878d.bindTooltip(
+                `<div>
+                     #18: Sonder Zuni Apartments LoHi
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_83ccb91ff76dc1355e6416a8ca7f6c76 = L.marker(
+                [25.8055506, -80.1883786],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_2431d7faed6868d7ab9eb4473af8b185 = L.popup({"maxWidth": 300});
+
+        
+            var html_7e471f8d7e44574d0d45330f40ca025f = $(`<div id="html_7e471f8d7e44574d0d45330f40ca025f" style="width: 100.0%; height: 100.0%;"><b>#19 - Sonder The Palace</b><br>3031 NE 4th Ave<br>Miami, FL<br><a href="https://product.costar.com/detail/all-properties/19759889/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_2431d7faed6868d7ab9eb4473af8b185.setContent(html_7e471f8d7e44574d0d45330f40ca025f);
+        
+
+        marker_83ccb91ff76dc1355e6416a8ca7f6c76.bindPopup(popup_2431d7faed6868d7ab9eb4473af8b185)
+        ;
+
+        
+    
+    
+            marker_83ccb91ff76dc1355e6416a8ca7f6c76.bindTooltip(
+                `<div>
+                     #19: Sonder The Palace
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2a372bd1fdf9a8101b4f951c3120e79c = L.marker(
+                [30.2517254, -97.7485822],
+                {}
+            ).addTo(map_28cf89c88b3d753a2b03e1bf64f1fc64);
+        
+    
+        var popup_89a9f36e68de313430b6fd7cb0f5ec1a = L.popup({"maxWidth": 300});
+
+        
+            var html_f80e571e59132071090ae0ba91ed9d39 = $(`<div id="html_f80e571e59132071090ae0ba91ed9d39" style="width: 100.0%; height: 100.0%;"><b>#20 - Sonder South Congress</b><br>1221 S Congress Ave<br>Austin, TX<br><a href="https://product.costar.com/detail/all-properties/19710009/summary" target="_blank">Open in CoStar</a></div>`)[0];
+            popup_89a9f36e68de313430b6fd7cb0f5ec1a.setContent(html_f80e571e59132071090ae0ba91ed9d39);
+        
+
+        marker_2a372bd1fdf9a8101b4f951c3120e79c.bindPopup(popup_89a9f36e68de313430b6fd7cb0f5ec1a)
+        ;
+
+        
+    
+    
+            marker_2a372bd1fdf9a8101b4f951c3120e79c.bindTooltip(
+                `<div>
+                     #20: Sonder South Congress
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
